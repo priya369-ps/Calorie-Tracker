@@ -1,0 +1,20 @@
+[
+  { "name": "Rice (White)", "caloriesPer100g": 130 },
+  { "name": "Rice (Brown)", "caloriesPer100g": 110 },
+  { "name": "Chicken Breast", "caloriesPer100g": 165 },
+  { "name": "Egg (Large)", "caloriesPerUnit": 70 },
+  { "name": "Apple", "caloriesPer100g": 52 },
+  { "name": "Banana", "caloriesPer100g": 89 },
+  { "name": "Salmon", "caloriesPer100g": 208 },
+  { "name": "Broccoli", "caloriesPer100g": 34 },
+  { "name": "Almonds", "caloriesPer100g": 579 },
+  { "name": "Oatmeal", "caloriesPer100g": 68 },
+  { "name": "Milk (Whole)", "caloriesPer100g": 61 },
+  { "name": "Peanut Butter", "caloriesPer100g": 588 },
+  { "name": "Greek Yogurt", "caloriesPer100g": 59 },
+  { "name": "Spinach", "caloriesPer100g": 23 },
+  { "name": "Sweet Potato", "caloriesPer100g": 86 },
+  { "name": "Avocado", "caloriesPer100g": 160 },
+  { "name": "Bread (Whole Wheat)", "caloriesPer100g": 250 },
+  { "name": "Quinoa", "caloriesPer100g": 120 }
+]
